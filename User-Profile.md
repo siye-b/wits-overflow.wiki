@@ -1,0 +1,1 @@
+A place to add a biography about yourself. Where you can view your points/credits, profile picture and more information about you.
