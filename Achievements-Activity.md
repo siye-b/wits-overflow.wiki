@@ -1,0 +1,1 @@
+A user can get a badge if they make an achievement.
